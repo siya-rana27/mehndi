@@ -87,9 +87,12 @@
     box-sizing: border-box;
 }
 
+
 html {
     scroll-behavior: smooth;
     scroll-padding-top: 100px;
+    max-width: 100%;
+    overflow-x: clip;
 }
 
 body {
@@ -98,8 +101,10 @@ body {
     color: var(--text-dark);
     font-size: 15px;
     line-height: 1.7;
-    overflow-x: hidden;
+    max-width: 100%;
+    overflow-x: clip;
 }
+
 
 body,
 button,
@@ -429,6 +434,7 @@ ul {
     grid-template-columns: 1fr 0.9fr;
     align-items: center;
     gap: 70px;
+    overflow-x: hidden;
 }
 
 .hero-content {
