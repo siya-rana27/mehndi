@@ -125,7 +125,7 @@ document.addEventListener("DOMContentLoaded", () => {
             (entries, observer) => {
                 entries.forEach((entry) => {
                     if (entry.isIntersecting) {
-                        entry.target.classList.add("revealed");
+                        entry.target.classList.add("active");
                         observer.unobserve(entry.target);
                     }
                 });
@@ -142,7 +142,7 @@ document.addEventListener("DOMContentLoaded", () => {
     } else {
         // Fallback for older browsers
         revealElements.forEach((element) => {
-            element.classList.add("revealed");
+            element.classList.add("active");
         });
     }
 
